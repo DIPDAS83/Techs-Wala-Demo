@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechLearn - Modern Technical Education</title>
+    <link rel="stylesheet" href="main_styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">TechLearn</a>
+            <nav>
+                <ul>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#dashboard">Dashboard</a></li>
+                    <li><a href="#mentors">Mentors</a></li>
+                    <li><a href="#calendar">Schedule</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Tech Illustration" class="hero-image">
+            <div class="hero-content">
+                <h1>Master <span class="typed-text"></span></h1>
+                <p>Join our interactive courses and learn from industry experts with hands-on projects and real-world applications.</p>
+                <div class="btn-container">
+                    <a href="#courses" class="btn">Explore Courses</a>
+                    <a href="#contact" class="btn btn-secondary">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="section" id="courses">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Our Featured Courses</h2>
+                <p>Learn the most in-demand technologies with our comprehensive courses designed for all skill levels.</p>
+            </div>
+            <div class="courses-grid">
+                <!-- Course 1 -->
+                <div class="course-card fade-in delay-1">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="React Course">
+                    </div>
+                    <div class="course-content">
+                        <span class="course-level intermediate">Intermediate</span>
+                        <h3 class="course-title">Advanced React Patterns</h3>
+                        <p class="course-description">Master advanced React concepts like hooks, context API, and performance optimization.</p>
+                        <div class="tags">
+                            <span class="tag">Frontend</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">SPA</span>
+                        </div>
+                        <div class="course-meta">
+                            <span class="course-duration"><i class="far fa-clock"></i> 12 hours</span>
+                            <span class="course-price">$99</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Course 2 -->
+                <div class="course-card fade-in delay-2">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1469&q=80" alt="Python Course">
+                    </div>
+                    <div class="course-content">
+                        <span class="course-level beginner">Beginner</span>
+                        <h3 class="course-title">Python Fundamentals</h3>
+                        <p class="course-description">Learn Python from scratch with hands-on exercises and real-world projects.</p>
+                        <div class="tags">
+                            <span class="tag">Programming</span>
+                            <span class="tag">Data Science</span>
+                            <span class="tag">Automation</span>
+                        </div>
+                        <div class="course-meta">
+                            <span class="course-duration"><i class="far fa-clock"></i> 8 hours</span>
+                            <span class="course-price">$79</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Course 3 -->
+                <div class="course-card fade-in delay-3">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="DevOps Course">
+                    </div>
+                    <div class="course-content">
+                        <span class="course-level advanced">Advanced</span>
+                        <h3 class="course-title">DevOps with Docker & Kubernetes</h3>
+                        <p class="course-description">Containerize and deploy applications at scale with industry best practices.</p>
+                        <div class="tags">
+                            <span class="tag">DevOps</span>
+                            <span class="tag">Cloud</span>
+                            <span class="tag">CI/CD</span>
+                        </div>
+                        <div class="course-meta">
+                            <span class="course-duration"><i class="far fa-clock"></i> 15 hours</span>
+                            <span class="course-price">$129</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Dashboard Section -->
+    <section class="section dashboard" id="dashboard">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Your Learning Dashboard</h2>
+                <p>Track your progress, view upcoming sessions, and manage your certifications.</p>
+            </div>
+            <div class="dashboard-grid">
+                <!-- Progress Card -->
+                <div class="dashboard-card fade-in delay-1">
+                    <h3><i class="fas fa-chart-line"></i> Learning Progress</h3>
+                    <div class="progress-container">
+                        <div class="progress-title">
+                            <span>Advanced React Patterns</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 75%;"></div>
+                        </div>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-title">
+                            <span>Python Fundamentals</span>
+                            <span>45%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 45%;"></div>
+                        </div>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-title">
+                            <span>DevOps with Docker</span>
+                            <span>20%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 20%;"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Certifications Card -->
+                <div class="dashboard-card fade-in delay-2">
+                    <h3><i class="fas fa-award"></i> Certifications</h3>
+                    <div class="certification-badge">
+                        <div class="badge-icon">
+                            <i class="fab fa-js"></i>
+                        </div>
+                        <div class="badge-info">
+                            <h4>JavaScript Fundamentals</h4>
+                            <p>Completed on May 15, 2023</p>
+                        </div>
+                    </div>
+                    <div class="certification-badge">
+                        <div class="badge-icon">
+                            <i class="fab fa-html5"></i>
+                        </div>
+                        <div class="badge-info">
+                            <h4>HTML & CSS Mastery</h4>
+                            <p>Completed on March 22, 2023</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Upcoming Sessions Card -->
+                <div class="dashboard-card fade-in delay-3">
+                    <h3><i class="fas fa-calendar-alt"></i> Upcoming Sessions</h3>
+                    <div class="upcoming-session">
+                        <div class="session-date">
+                            <span class="day">15</span>
+                            <span class="month">Jun</span>
+                        </div>
+                        <div class="session-info">
+                            <h4>React Hooks Deep Dive</h4>
+                            <p>10:00 AM - 12:00 PM (GMT)</p>
+                        </div>
+                    </div>
+                    <div class="upcoming-session">
+                        <div class="session-date">
+                            <span class="day">18</span>
+                            <span class="month">Jun</span>
+                        </div>
+                        <div class="session-info">
+                            <h4>Python Data Structures</h4>
+                            <p>2:00 PM - 4:00 PM (GMT)</p>
+                        </div>
+                    </div>
+                    <div class="upcoming-session">
+                        <div class="session-date">
+                            <span class="day">22</span>
+                            <span class="month">Jun</span>
+                        </div>
+                        <div class="session-info">
+                            <h4>Docker Workshop</h4>
+                            <p>11:00 AM - 1:00 PM (GMT)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mentors Section -->
+    <section class="section" id="mentors">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Meet Our Mentors</h2>
+                <p>Learn from industry experts with years of practical experience in their fields.</p>
+            </div>
+            <div class="mentors-grid">
+                <!-- Mentor 1 -->
+                <div class="mentor-card fade-in delay-1">
+                    <div class="mentor-bg"></div>
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Mentor" class="mentor-image">
+                    <h3 class="mentor-name">Sarah Johnson</h3>
+                    <p class="mentor-role">Senior Frontend Developer</p>
+                    <p class="mentor-bio">Specializing in React and Vue.js with 8+ years of experience building scalable web applications.</p>
+                    <div class="mentor-skills">
+                        <span class="mentor-skill">React</span>
+                        <span class="mentor-skill">TypeScript</span>
+                        <span class="mentor-skill">GraphQL</span>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Mentor 2 -->
+                <div class="mentor-card fade-in delay-2">
+                    <div class="mentor-bg"></div>
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Mentor" class="mentor-image">
+                    <h3 class="mentor-name">Michael Chen</h3>
+                    <p class="mentor-role">DevOps Engineer</p>
+                    <p class="mentor-bio">Cloud infrastructure specialist with expertise in AWS, Docker, and Kubernetes.</p>
+                    <div class="mentor-skills">
+                        <span class="mentor-skill">AWS</span>
+                        <span class="mentor-skill">Docker</span>
+                        <span class="mentor-skill">Terraform</span>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Mentor 3 -->
+                <div class="mentor-card fade-in delay-3">
+                    <div class="mentor-bg"></div>
+                    <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Mentor" class="mentor-image">
+                    <h3 class="mentor-name">Emma Rodriguez</h3>
+                    <p class="mentor-role">Data Scientist</p>
+                    <p class="mentor-bio">Machine learning expert with focus on Python, Pandas, and TensorFlow applications.</p>
+                    <div class="mentor-skills">
+                        <span class="mentor-skill">Python</span>
+                        <span class="mentor-skill">Pandas</span>
+                        <span class="mentor-skill">TensorFlow</span>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calendar Section -->
+    <section class="section" id="calendar">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Class Schedule</h2>
+                <p>View and manage your upcoming live classes and events.</p>
+            </div>
+            <div class="calendar-container fade-in">
+                <div class="calendar-header">
+                    <h3 class="calendar-title">August 2025</h3>
+                    <div class="calendar-nav">
+                        <button id="prevMonth"><i class="fas fa-chevron-left"></i></button>
+                        <button id="nextMonth"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+                <div class="calendar-grid">
+                    <div class="calendar-day-header">Sun</div>
+                    <div class="calendar-day-header">Mon</div>
+                    <div class="calendar-day-header">Tue</div>
+                    <div class="calendar-day-header">Wed</div>
+                    <div class="calendar-day-header">Thu</div>
+                    <div class="calendar-day-header">Fri</div>
+                    <div class="calendar-day-header">Sat</div>
+                    
+                    <!-- Calendar days will be populated by JavaScript -->
+                    <div class="calendar-day empty"></div>
+                    <div class="calendar-day empty"></div>
+                    <div class="calendar-day empty"></div>
+                    <div class="calendar-day empty"></div>
+                    <div class="calendar-day empty"></div>
+                    <div class="calendar-day">
+                        <div class="calendar-day-number">1</div>
+                    </div>
+                    <div class="calendar-day">
+                        <div class="calendar-day-number">2</div>
+                    </div>
+                    <div class="calendar-day">
+                        <div class="calendar-day-number">3</div>
+                    </div>
+                    <div class="calendar-day">
+                        <div class="calendar-day-number">4</div>
+                    </div>
+                    <div class="calendar-day">
+                        <div class="calendar-day-number">5</div>
+                    </div>
+                    <div class="calendar-day">
+                        <div class="calendar-day-number">6</div>
+                        <div class="calendar-event lecture">React Intro</div>
+                    </div>
+                    <div class="calendar-day">
+                        <div class="calendar-day-number">7</div>
+                    </div>
+                    <div class="calendar-day">
+                        <div class="calendar-day-number">8</div>
+                    </div>
+                    <div class="calendar-day">
+                        <div class="calendar-day-number">9</div>
+                        <div class="calendar-event qa">Q&A Session</div>
+                    </div>
+                    <div class="calendar-day">
+                        <div class="calendar-day-number">10</div>
+                    </div>
+                    <div class="calendar-day">
+                        <div class="calendar-day-number">11</div>
+                    </div>
+                    <div class="calendar-day">
+                        <div class="calendar-day-number">12</div>
+                        <div class="calendar-event lab">Python Lab</div>
+                    </div>
+                    <div class="calendar-day">
+                        <div class="calendar-day-number">13</div>
+                    </div>
+                    <div class="calendar-day">
+                        <div class="calendar-day-number">14</div>
+                    </div>
+                    <div class="calendar-day">
+                        <div class="calendar-day-number">15</div>
+                        <div class="calendar-event lecture">React Hooks</div>
+                    </div>
+                    <div class="calendar-day today">
+                        <div class="calendar-day-number">16</div>
+                    </div>
+                    <div class="calendar-day">
+                        <div class="calendar-day-number">17</div>
+                    </div>
+                    <div class="calendar-day">
+                        <div class="calendar-day-number">18</div>
+                        <div class="calendar-event lecture">Python Data</div>
+                    </div>
+                    <div class="calendar-day">
+                        <div class="calendar-day-number">19</div>
+                    </div>
+                    <div class="calendar-day">
+                        <div class="calendar-day-number">20</div>
+                    </div>
+                    <div class="calendar-day">
+                        <div class="calendar-day-number">21</div>
+                    </div>
+                    <div class="calendar-day">
+                        <div class="calendar-day-number">22</div>
+                        <div class="calendar-event lab">Docker Lab</div>
+                    </div>
+                    <div class="calendar-day">
+                        <div class="calendar-day-number">23</div>
+                    </div>
+                    <div class="calendar-day">
+                        <div class="calendar-day-number">24</div>
+                    </div>
+                    <div class="calendar-day">
+                        <div class="calendar-day-number">25</div>
+                    </div>
+                    <div class="calendar-day">
+                        <div class="calendar-day-number">26</div>
+                        <div class="calendar-event qa">Q&A Session</div>
+                    </div>
+                    <div class="calendar-day">
+                        <div class="calendar-day-number">27</div>
+                    </div>
+                    <div class="calendar-day">
+                        <div class="calendar-day-number">28</div>
+                    </div>
+                    <div class="calendar-day">
+                        <div class="calendar-day-number">29</div>
+                        <div class="calendar-event lecture">Kubernetes</div>
+                    </div>
+                    <div class="calendar-day">
+                        <div class="calendar-day-number">30</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Get In Touch</h2>
+                <p>Have questions or feedback? We'd love to hear from you!</p>
+            </div>
+            <form class="contact-form fade-in" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" class="form-control" required></textarea>
+                </div>
+                <div class="form-submit">
+                    <button type="submit" class="btn">Send Message</button>
+                </div>
+                <div class="form-message" id="formMessage"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>TechLearn</h3>
+                    <p>Empowering the next generation of developers and technologists through interactive, project-based learning.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#courses">Courses</a></li>
+                        <li><a href="#mentors">Mentors</a></li>
+                        <li><a href="#calendar">Schedule</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Resources</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Connect</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fab fa-twitter"></i> Twitter</a></li>
+                        <li><a href="#"><i class="fab fa-linkedin"></i> LinkedIn</a></li>
+                        <li><a href="#"><i class="fab fa-github"></i> GitHub</a></li>
+                        <li><a href="#"><i class="fab fa-discord"></i> Discord</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 TechLearn. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="main_script.js"></script>
+</body>
+</html>
